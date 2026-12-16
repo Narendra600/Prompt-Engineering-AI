@@ -34,6 +34,27 @@ In short, Prompt Engineering is about communicating effectively with AI models, 
 
   Here is a one-line summary of both concepts as explained by Vikas in the session:
 
+
+Here is a short summary of the last 20 minutes of the session:
+
+Vikas discussed how to use AI tools effectively for cloud and DevOps work. Key points covered:
+
+Prompt Management: He advised creating a proper prompt library or repository (like a private Git repo) instead of saving prompts on WhatsApp or notes. Keeping prompts organized by project is important.
+
+Production Safety: Never directly delete anything from production environments. Always move files to a safe location first, take backups, and get approvals. Even after manager approval, keep a personal backup copy. Never run direct database queries on production without caution.
+
+Agent and Skills Setup: Sanket demonstrated how he created skill files (like accounts management, code review, bug investigation) inside a .claude folder and used separate agents (architect, reviewer, developer) for different tasks in his society management project.
+
+Ravi demonstrated his multi-agent setup where he created a master agent with 11 modules for his travel agency application. Each agent had a specific role, and a progress report was generated automatically after each task.
+
+Local AI Setup: Vikas revealed he set up a local AI environment on his own laptop using an NPU (hardware component), avoiding the high costs of cloud-based tools like Claude. He showed how multiple agents with different skill sets can run locally without paying for external subscriptions.
+
+Right Tool for Right Job: Just like choosing the right vehicle for the right terrain, you must choose the right AI model for the right task. Use different tools for different purposes rather than relying on one single tool.
+
+Skill Files: Adding skill files to AI agents makes them act as experts in specific areas, giving more accurate and focused results.
+
+The overall message was to work smarter with AI by organizing prompts, using the right tools, setting up agents with proper skills, and always being cautious in production environments.
+
 Prompt Engineering: It is the practice of writing clear and specific inputs (prompts) to an AI/LLM model so that it understands your requirement and gives you an accurate and useful output.
 
 Vibe Coding: It is using AI-powered platforms (like Lovable or Bolt.new) where you simply describe your business requirement and the platform automatically generates a ready-made application or website for you.
