@@ -1,0 +1,39 @@
+Session Summary: AI and Prompt Engineering (Day 1)
+
+The session was conducted by Vikas (CloudDevOpsHub) and focused on two main topics: Prompt Engineering and Vibe Coding.
+
+Prompt Engineering means crafting a well-structured input (prompt) to an AI/LLM model (like ChatGPT or Claude) so that it gives you accurate and useful output. The better your prompt, the better the response.
+
+Vibe Coding refers to platforms like Lovable or bolt.new that use AI to build full applications (websites, front-end, etc.) just by describing your business requirement.
+
+Key Rules for Good Prompts (CRAFT Framework):
+C - Context: Who are you and what is the background?
+R - Role: Tell AI to "act as" a developer, engineer, interviewer, etc.
+A - Action: What do you want it to do?
+F - Format: What output format do you want? (table, bullet points, paragraph)
+T - Tone: Should it be professional, friendly, simple?
+
+Another similar framework mentioned is CRISP (Context, Role, Instruction, Scope, Purpose).
+
+Example Prompt (Prompt Engineering):
+"Act as a senior DevOps engineer with 10 years of experience. I am preparing for a cloud engineering interview. Ask me 20 questions starting from basic to advanced level. At the end, rate my answers."
+
+This is a good prompt because it gives role, action, context, and expected output format.
+
+Example Prompt (Vibe Coding):
+You go to a platform like Lovable or bolt.new and type: "Build a task management web app with a blue theme, login page, and dashboard." The platform will generate the full application for you using AI.
+
+Important Tips shared in the session:
+Break your work into smaller tasks, do not try to get everything in one prompt.
+Create separate projects in ChatGPT for different purposes (office work, cloud learning, etc.).
+Always give context, role, and expected output to get specific results.
+You can even ask ChatGPT to generate a prompt for you based on your requirement.
+
+In short, Prompt Engineering is about communicating effectively with AI models, while Vibe Coding is about using specialized AI platforms to build applications. Both require good prompting skills to get the best results.
+
+
+  Here is a one-line summary of both concepts as explained by Vikas in the session:
+
+Prompt Engineering: It is the practice of writing clear and specific inputs (prompts) to an AI/LLM model so that it understands your requirement and gives you an accurate and useful output.
+
+Vibe Coding: It is using AI-powered platforms (like Lovable or Bolt.new) where you simply describe your business requirement and the platform automatically generates a ready-made application or website for you.
