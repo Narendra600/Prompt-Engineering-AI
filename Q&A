@@ -1,0 +1,25 @@
+Here are Q&A from the session, each in one line:
+
+Q: What is Prompt Engineering? A: It is the practice of crafting inputs to AI models to get accurate and useful outputs.
+
+Q: What is Vibe Coding? A: It is using AI-powered platforms like Lovable or Bolt.new to build applications by describing your business requirement.
+
+Q: What is the CRAFT framework? A: CRAFT stands for Context, Role, Action, Format, and Tone to structure better prompts.
+
+Q: What is the CRISP framework? A: CRISP stands for Context, Role, Instruction, Scope, and Purpose for writing effective prompts.
+
+Q: How should you organize ChatGPT for different work? A: Create separate projects in ChatGPT so each project maintains its own memory and context.
+
+Q: What is the golden rule for writing prompts? A: Your prompt should not be one line but three to five lines with clear context and details.
+
+Q: What should you avoid when using AI for troubleshooting? A: Never just say "fix it" without providing the current code or configuration and the exact error.
+
+Q: What is a skill file in Claude? A: It is a predefined set of instructions that tells the AI agent how to behave for a specific task.
+
+Q: What should you never do directly in a production environment? A: Never directly delete anything or execute queries in production without backup and proper approval.
+
+Q: Why should you break tasks into smaller parts when using AI? A: Smaller tasks give more precise and accurate results and avoid missing or breaking previous work.
+
+Q: What is a Prompt Management Library? A: It is a organized repository like a Git repo where you save and manage all your reusable prompts.
+
+Q: What is the benefit of running AI models locally? A: It saves cost compared to paid cloud subscriptions like Claude by using your own hardware resources.
