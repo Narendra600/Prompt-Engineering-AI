@@ -54,3 +54,91 @@ GOOGLE_API_KEY = "your-api-key-here"
 
 
 
+
+
+
+
+Based on the meeting context, here is how the Gemini API key was created and connected to AWS:
+
+Creating the Gemini API Key:
+The instructor (Vikas) went to Google AI Studio, where he created an API key. He mentioned navigating to the studio, selecting the option to create a key, and then copying that key once it was generated.
+
+Connecting the API Key to the Application on AWS:
+
+A new folder (directory) was created on the AWS server.
+Inside that folder, a secret file was created (referred to as a dot env or secret file, e.g., .env or similar).
+The file was opened using a text editor (vi/vim editor) by pressing "I" to enter insert mode.
+The copied Gemini API key was then pasted into this file using right-click and paste.
+After pasting, the file was saved using the escape key followed by the command :wq (double column WQ).
+The save was verified using the "cat" command to confirm the key was stored correctly.
+The API key inside this file was then used by the Python application (app.py), which was running on the AWS instance, to integrate with the Gemini AI model.
+Additional Note:
+During the session, students encountered an error because the Gemini model version used in the code (mentioned as Gemini 1.5 Flash) was deprecated. The fix suggested was to update the model name in app.py to a newer available model version (such as Gemini 1.5 Flash or a later version like gemini-2.0-flash or similar). The model name needed to be changed directly in the app.py file at the relevant line where the model was defined.
+
+In short, the API key was generated from Google AI Studio, stored in a secret file on the AWS server, and the Python app (app.py) used that key to connect to the Gemini API.
+
+Based on the meeting transcript, here is a step-by-step explanation of the practical session related to EC2 VM and the code setup with line numbers:
+
+Step 1 - EC2 VM Setup:
+The instructor (Vikas) worked on an AWS EC2 instance. Students were asked to log into their AWS accounts. The session involved navigating to the AWS console to get the external IP of the EC2 instance (mentioned around line 52 of the code).
+
+Step 2 - Create a Folder/Directory:
+On the EC2 VM terminal, a new folder/directory was created. Students were instructed to create this folder and then navigate into it.
+
+Step 3 - Create a Secret File:
+Inside the folder, a secret file was created to store the API key. Students opened the file in insert mode (pressing I), then right-clicked to paste the API key into the file.
+
+Step 4 - Save the File:
+After pasting the API key, students pressed Escape, then typed :wq to save and exit. The cat command was used to verify the saved key (cat .stream/secret or similar).
+
+Step 5 - Line Number 17 (API Key Integration):
+On line number 17 of the main code file, the API key was placed. Students copied their Gemini API key from Google AI Studio and pasted it at line 17.
+
+Step 6 - Line Number 49 and 52 (External IP):
+Around line 49-52, the external IP of the EC2 instance was used to run and access the application. Students fetched the external IP from their AWS account and used it along with the port number.
+
+Step 7 - Run the Application (app.py):
+The Python application file app.py was executed on the EC2 VM. This is a Flask/web server based Python application. Once run, students accessed the frontend through the external IP and port.
+
+Step 8 - Error Encountered:
+Some students faced an error related to the Gemini 1.5 Flash model being deprecated/no longer available. The recommended fix was to update the model name in the code to the latest version (Gemini 2.0 Flash or similar). Students were asked to find the exact line and file in the code where the model name was mentioned and update it accordingly.
+
+Note: The transcript does not provide every exact line number in full detail, so some steps are based on the available context from the session.
+
+
+Based on the meeting transcript, here is a step-by-step explanation of what Vikas covered in the session related to the practical setup (which appears to be about integrating an API key into a Python app, likely for an ATS-related project):
+
+Step 1: Create a Folder
+Vikas first created a new folder/directory on the system using a command in the terminal.
+
+Step 2: Create a Secret File
+Inside that folder, he created a secret file (like a .env or config file) to store the API key securely.
+
+Step 3: Open the File in Insert Mode
+He opened the file in a text editor (likely Vim), pressed "I" to enter insert mode, then right-clicked and pasted the API key into the file.
+
+Step 4: Save the File
+After pasting the API key, he pressed Escape, then typed :wq to save and exit the file.
+
+Step 5: Verify Using Cat Command
+He used the "cat" command to verify that the API key was saved correctly in the secret file (e.g., cat .stream.secret).
+
+Step 6: Run the Application
+He navigated to line number 52 of the code and took the external IP from AWS account to run the Python application (app.py). The application was executed using the terminal.
+
+Step 7: Access the Application
+After running the app.py file, the web application became live. Students were asked to copy the external IP and port separately and open the application in a browser.
+
+Step 8: Test the Application (ATS Feature)
+Once the application was running, Vikas demonstrated the ATS (Applicant Tracking System) feature by copying a job description and pasting it into the application. He picked a job listing and copied the full job description to test the resume matching feature.
+
+Step 9: Upload Resume
+He uploaded a resume (Naveen Kumar's resume was used as an example) into the application to check the match score against the job description.
+
+Note: Towards the end, some students faced errors like "resource exhausted" (error 540 2), which Vikas acknowledged and indicated he had already anticipated such issues.
+
+This session was a hands-on AI integration project where the ATS tool was built using Python and connected via an API key on an AWS server.
+
+
+
+
