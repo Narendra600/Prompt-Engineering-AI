@@ -10,3 +10,20 @@ AI Agent:
 An AI Agent is the individual unit that works within the Agentic AI framework. It is a component that is already pre-trained and assigned to perform a specific task or coordinate with other agents. Vikas explained that an AI Agent handles a specific piece of work in a workflow. Multiple agents together can complete a bigger, more complex task. For example, one agent may search for flights, another may compare prices, and another may complete the booking.
 
 In summary, Generative AI generates content, Agentic AI performs and automates tasks by coordinating agents, and AI Agents are the individual workers within that system that execute specific tasks to achieve the overall goal.
+
+
+
+
+Here is a summary of the last 30 minutes of the session:
+
+The session covered the following key topics:
+
+AI Concepts Discussion: The instructor (Vikas) discussed the basics of Artificial Intelligence, including Generative AI, Agentic AI, and future AI stages like ANI, AGI, and ASI. He explained that AI is not new and has been around since the 1900s, but became widely accessible from 2023 onwards through tools like ChatGPT. He also mentioned that companies like Anthropic, Meta, and Nvidia are racing to achieve ASI.
+
+Project Overview: The session focused on building a Resume Analyzer application that matches a resume against a job description and identifies missing keywords. The application will be built using Python and Streamlit, integrated with Google Cloud's Gemini AI model, and deployed on AWS EC2, making it a multi-cloud project.
+
+7-Part Project Setup Plan: The instructor outlined the steps involved, including creating an EC2 instance on AWS, installing Python and dependencies, setting up a virtual environment, configuring environment variables, integrating the Gemini API, and running the application.
+
+Practical Implementation: The instructor walked through the following hands-on steps with participants. First, creating an EC2 instance on AWS with Ubuntu, allowing traffic on port 8501 for the Streamlit web application. Second, connecting to the VM using EC2 Instance Connect. Third, beginning the installation of Python 3, pip, virtual environment tools, Git, and Poppler (a Python library used to convert PDFs to images).
+
+The session was interactive, with participants answering questions about AI concepts and following along with the AWS setup. The instructor emphasized that this is a multi-cloud project combining AWS and Google Cloud Platform (GCP).
