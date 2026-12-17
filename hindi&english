@@ -1,0 +1,29 @@
+Here is the explanation of why the instructor created the virtual environment, based on the last few minutes of the session, in both Hindi and English:
+
+ENGLISH EXPLANATION:
+
+The instructor created the virtual environment and ran this Python-based AI project for several important reasons:
+
+Learning Python Application Structure: The instructor wanted students to understand how a Python application works, including concepts like virtual environments and how code is organized.
+
+TOML Integration Concept: The TOML file concept was taught so that students understand how to integrate AI models into different types of applications, whether Python-based, Java-based, or .NET-based.
+
+Avoiding LLM Installation on Server: The instructor specifically mentioned that he does not want students to install a full LLM (Large Language Model) on their own server. Instead, by using a ready-made model like Google Gemini through an API key defined in the TOML file, students can use powerful AI without heavy server setup.
+
+Practical Resume ATS Tool: The application built was an ATS (Applicant Tracking System) resume checker, so students can practically use it to match their resume with a job description before applying, aiming for at least 90% match.
+
+Interview Preparation: The instructor also wanted students to be able to talk about this project confidently in interviews, mentioning that they integrated AI into a Python application.
+
+HINDI EXPLANATION:
+
+Instructor ne virtual environment isliye banaya kyunki:
+
+Python application ka structure sikhana tha, jisme virtual environment ek important concept hai.
+
+TOML concept sikhaya gaya taaki students samjhe ki kaise kisi bhi application, chahe Java ho, Python ho ya .NET ho, mein AI model integrate kiya jaata hai.
+
+Server par LLM install karna avoid karna tha. Ready-made model jaise Google Gemini ko API key ke through use karna zyada practical hai.
+
+Ek real-world ATS resume checker application banai gayi, jisse students apna resume job description se match kar sakein, aur kam se kam 90% match target kar sakein.
+
+Interview mein yeh project confidently discuss kar sakein, yahi instructor ka main goal tha.
