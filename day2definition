@@ -1,0 +1,12 @@
+Here is an explanation of Generative AI, Agentic AI, and AI Agent as explained by Vikas in the session:
+
+Generative AI:
+Generative AI is the type of AI that can create or generate content based on your prompts. Examples include ChatGPT, which people use daily. With Generative AI, you can generate text, images, videos, write emails, do corrections, and create various content. For example, if you want to plan a trip to Goa, you can ask a Generative AI tool about places to visit, budget planning, and it will generate a complete travel plan for you. Models like GPT, Claude (Opus), and Astra are examples of trained models used in Generative AI. These models are already pre-trained and you use them based on your need and budget.
+
+Agentic AI:
+Agentic AI goes one step further than Generative AI. It does not just generate content, it actually performs tasks and coordinates a series of complex work on your behalf. It works towards a specific goal by using tools and applications. For example, instead of just giving you a travel plan, Agentic AI can actually go to a travel website, fill in your credit card or debit card details, and book the tickets for you automatically. It coordinates with different agents to complete complex tasks end to end without you doing the manual steps.
+
+AI Agent:
+An AI Agent is the individual unit that works within the Agentic AI framework. It is a component that is already pre-trained and assigned to perform a specific task or coordinate with other agents. Vikas explained that an AI Agent handles a specific piece of work in a workflow. Multiple agents together can complete a bigger, more complex task. For example, one agent may search for flights, another may compare prices, and another may complete the booking.
+
+In summary, Generative AI generates content, Agentic AI performs and automates tasks by coordinating agents, and AI Agents are the individual workers within that system that execute specific tasks to achieve the overall goal.
