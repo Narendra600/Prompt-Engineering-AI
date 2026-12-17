@@ -23,3 +23,33 @@ Q: Why should you break tasks into smaller parts when using AI? A: Smaller tasks
 Q: What is a Prompt Management Library? A: It is a organized repository like a Git repo where you save and manage all your reusable prompts.
 
 Q: What is the benefit of running AI models locally? A: It saves cost compared to paid cloud subscriptions like Claude by using your own hardware resources.
+
+
+
+
+
+Here are Q&A based on the session:
+
+Q1: What was the main topic of this session?
+A1: The session focused on AI integration in a Python application, specifically integrating a Gemini AI model (API key setup) into a Python app deployed on AWS.
+
+Q2: What error did students encounter while running the application?
+A2: Students encountered a "Resource Exhausted" error and a deprecated model error. The Gemini 2.5 Flash model used in the code was no longer available (deprecated).
+
+Q3: How was the deprecated model error fixed?
+A3: The fix was to open the app.py file using the VI editor, go to line number 27, and replace the deprecated Gemini 2.5 model name with the updated version (Gemini 3.5 Flash or the latest available model).
+
+Q4: Where was the API key stored in the project?
+A4: The API key was stored in a secret file created inside a dedicated folder. The instructor opened the file using VI editor, switched to insert mode, pasted the API key, and saved the file using the :wq command.
+
+Q5: Which file contained the AI model configuration?
+A5: The app.py file contained the AI model configuration. The model name was hard-coded inside this file at line number 27.
+
+Q6: What command was used to verify the API key was saved correctly?
+A6: The cat command was used to verify the content of the secret file after saving.
+
+Q7: What was the instructor's advice regarding such deprecation issues?
+A7: The instructor mentioned that such issues are common and can occur every two weeks or every month as AI models get updated or deprecated. Developers need to stay updated and fix the model name in the code accordingly.
+
+Q8: What was the purpose of the application being built?
+A8: The application was a Python-based web app (app.py using a web server) integrated with the Gemini AI API. It allowed users to upload a resume and get AI-based analysis, such as "Tell me about this resume."
