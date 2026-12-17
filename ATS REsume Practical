@@ -23,8 +23,8 @@ git clone https://github.com/CloudDevOpsHub/Application-Tracking-System.git
 Step-2  cd Application-Tracking-System
 
 Step-3 Set Up a Virtual Environment
- python3 -m venv venv
- source venv/bin/activate
+ python3 -m venv venv                                       (virtual environment created)
+ source venv/bin/activate                                   (Activated it virtual environment)
 
 Step-4 Install Project Dependencies
  pip install --upgrade pip
